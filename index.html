@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d16">
+  <title>PULSE TRADING AI</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #080d16;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    header { text-align: center; margin: 25px 0; }
+    h1 { color: #a3ff42; letter-spacing: 2px; }
+    .card {
+      background: #131e2c;
+      border: 1px solid #26384a;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+    .green { color: #a3ff42; }
+    button {
+      width: 100%;
+      padding: 15px;
+      border: 0;
+      border-radius: 10px;
+      background: #a3ff42;
+      color: #080d16;
+      font-weight: bold;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PULSE TRADING AI</h1>
+    <p>Analyse intelligente des marchés</p>
+  </header>
+
+  <div class="card">
+    <h2>Tableau de bord</h2>
+    <p>Marché : <strong>EUR/USD</strong></p>
+    <p>Unité de temps : <strong>5 minutes</strong></p>
+    <p>Mode : <span class="green">SIMULATION</span></p>
+  </div>
+
+  <div class="card">
+    <h2>Analyse du marché</h2>
+    <p id="signal">En attente d'analyse...</p>
+    <button onclick="analyser()">Lancer une analyse de démonstration</button>
+  </div>
+
+  <div class="card">
+    <h2>À propos</h2>
+    <p>Cette première version est une maquette. Elle ne reçoit pas encore de données réelles et ne passe aucun ordre.</p>
+  </div>
+
+  <script>
+    function analyser() {
+      document.getElementById("signal").textContent =
+        "Analyse de démonstration : données de marché non connectées.";
+    }
+  </script>
+</body>
+</html>
